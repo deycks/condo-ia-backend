@@ -1,0 +1,12 @@
+fastapi
+uvicorn
+python-dotenv
+supabase
+langchain
+langchain-openai
+pydantic
+langchain-google-genai
+google-generativeai
+pypdf
+tiktoken
+langchain-community
